@@ -1,0 +1,19 @@
+
+### Арендовать книгу
+POST http://localhost:8080/api/rents
+Content-Type: application/json
+
+{
+  "userId": 2,
+  "bookId": 1,
+  "rentalDays": 14
+}
+
+### Вернуть книгу по id
+POST http://localhost:8080/api/rents/1/return
+
+### Получить список аренд пользователя
+GET http://localhost:8080/api/rents/user/2
+
+### Получить все просроченные книги
+GET http://localhost:8080/api/rents/overdue
