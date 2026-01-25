@@ -2,10 +2,13 @@ package org.pet.bookms.service;
 
 import jakarta.persistence.EntityNotFoundException;
 import lombok.RequiredArgsConstructor;
-import org.pet.bookms.entity.*;
-import org.pet.bookms.repository.BookRepository;
-import org.pet.bookms.repository.RentRepository;
-import org.pet.bookms.repository.UserRepository;
+import org.pet.bookms.database.entity.Book;
+import org.pet.bookms.database.entity.BookStatus;
+import org.pet.bookms.database.entity.Rent;
+import org.pet.bookms.database.entity.RentStatus;
+import org.pet.bookms.database.repository.BookRepository;
+import org.pet.bookms.database.repository.RentRepository;
+import org.pet.bookms.database.repository.UserRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -27,7 +30,7 @@ public class RentService {
 
         var user = userRepository.findById(userId)
                 .orElseThrow(() -> new EntityNotFoundException("User not found"));
-        if (user.isBlocked()) {
+        if (!user.isEnabled()) {
             throw new IllegalStateException("User is blocked");
         }
 
@@ -77,9 +80,6 @@ public class RentService {
         }
 
         boolean overdue = rent.getDueDate().isBefore(LocalDate.now());
-        if (overdue) {
-            // todo make some logging
-        }
 
         rent.setReturnDate(LocalDate.now());
 

@@ -1,9 +1,9 @@
-package org.pet.bookms.repository;
+package org.pet.bookms.database.repository;
 
-import org.pet.bookms.entity.Book;
-import org.pet.bookms.entity.Rent;
-import org.pet.bookms.entity.RentStatus;
-import org.pet.bookms.entity.User;
+import org.pet.bookms.database.entity.Book;
+import org.pet.bookms.database.entity.Rent;
+import org.pet.bookms.database.entity.RentStatus;
+import org.pet.bookms.database.entity.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;

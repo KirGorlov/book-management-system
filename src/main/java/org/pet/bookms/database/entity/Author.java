@@ -1,4 +1,4 @@
-package org.pet.bookms.entity;
+package org.pet.bookms.database.entity;
 
 import jakarta.persistence.*;
 import lombok.*;
@@ -6,8 +6,9 @@ import lombok.*;
 import java.time.LocalDate;
 import java.util.Set;
 
-@Data
-@EqualsAndHashCode(exclude = {"fullName", "birthDate", "books"})
+@Getter
+@Setter
+@EqualsAndHashCode(onlyExplicitlyIncluded = true)
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder

@@ -1,8 +1,8 @@
-INSERT INTO users (email, password, name, role, is_blocked)
+INSERT INTO users (email, password, name, role, enabled)
 VALUES
-    ('admin@library.com', '$2a$10$adminhash', 'Admin', 'ADMIN', false),
-    ('user1@mail.com', '$2a$10$user1hash', 'Ivan Ivanov', 'USER', false),
-    ('user2@mail.com', '$2a$10$user2hash', 'Petr Petrov', 'USER', true);
+    ('admin@library.com', '$2a$10$adminhash', 'Admin', 'ADMIN', true),
+    ('user1@mail.com', '$2a$10$user1hash', 'Ivan Ivanov', 'USER', true),
+    ('user2@mail.com', '$2a$10$user2hash', 'Petr Petrov', 'USER', false);
 
 INSERT INTO authors (full_name, birth_date)
 VALUES

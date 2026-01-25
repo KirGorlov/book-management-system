@@ -6,10 +6,13 @@ import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
-import org.pet.bookms.entity.*;
-import org.pet.bookms.repository.BookRepository;
-import org.pet.bookms.repository.RentRepository;
-import org.pet.bookms.repository.UserRepository;
+import org.pet.bookms.database.entity.Book;
+import org.pet.bookms.database.entity.Rent;
+import org.pet.bookms.database.entity.RentStatus;
+import org.pet.bookms.database.entity.User;
+import org.pet.bookms.database.repository.BookRepository;
+import org.pet.bookms.database.repository.RentRepository;
+import org.pet.bookms.database.repository.UserRepository;
 
 import java.time.LocalDate;
 import java.util.Optional;

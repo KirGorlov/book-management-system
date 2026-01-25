@@ -1,4 +1,4 @@
-package org.pet.bookms.entity;
+package org.pet.bookms.database.entity;
 
 import jakarta.persistence.*;
 import lombok.*;

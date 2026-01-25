@@ -15,7 +15,9 @@ spring:
       ddl-auto: validate
     show-sql: true
     open-in-view: false
-
+jwt:
+  secret: "very-very-very-very-long-secret-key-12345678"
+  expiration-ms: 3600000
 server:
   port: 8080
 logging:

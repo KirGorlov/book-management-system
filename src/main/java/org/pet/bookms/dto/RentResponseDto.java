@@ -1,9 +1,11 @@
 package org.pet.bookms.dto;
 
-import org.pet.bookms.entity.RentStatus;
+import io.swagger.v3.oas.annotations.media.Schema;
+import org.pet.bookms.database.entity.RentStatus;
 
 import java.time.LocalDate;
 
+@Schema(description = "DTO returned for a rent")
 public record RentResponseDto(
         Long id,
         Long userId,

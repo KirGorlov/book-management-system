@@ -1,11 +1,12 @@
-package org.pet.bookms.entity;
+package org.pet.bookms.database.entity;
 
 import jakarta.persistence.*;
 import lombok.*;
 
 import java.util.Set;
 
-@Data
+@Getter
+@Setter
 @EqualsAndHashCode(exclude = {"authors"})
 @NoArgsConstructor
 @AllArgsConstructor

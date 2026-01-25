@@ -5,7 +5,7 @@ CREATE TABLE IF NOT EXISTS users
     password VARCHAR(255) NOT NULL ,
     name VARCHAR(32) ,
     role VARCHAR(32) ,
-    is_blocked BOOLEAN NOT NULL DEFAULT false
+    is_blocked BOOLEAN NOT NULL DEFAULT true
 );
 
 CREATE TABLE IF NOT EXISTS authors

@@ -1,4 +1,4 @@
-package org.pet.bookms.entity;
+package org.pet.bookms.database.entity;
 
 public enum BookStatus {
     AVAILABLE, UNAVAILABLE

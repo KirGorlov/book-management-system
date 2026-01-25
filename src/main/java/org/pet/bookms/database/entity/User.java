@@ -1,4 +1,4 @@
-package org.pet.bookms.entity;
+package org.pet.bookms.database.entity;
 
 import jakarta.persistence.*;
 import lombok.*;
@@ -28,5 +28,5 @@ public class User {
     private Role role;
 
     @Column(nullable = false)
-    private boolean isBlocked;
+    private boolean enabled = true;
 }
